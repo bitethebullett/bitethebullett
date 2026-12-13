@@ -1,5 +1,5 @@
 <div align="center">
 
-re theming but im a bum its gonna be like 2 weeks
+too lazy to make this pretty again im bullett or a million other names i like deadlock and overwatch and project moon okay bye
 
 </div>
